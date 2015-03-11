@@ -1,0 +1,1 @@
+The goal of this document is to give examples of every feature in ScalaFunctional. Additional contributions are welcome, this should serve as a library of examples to see what the package can do.
